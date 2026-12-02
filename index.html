@@ -1,0 +1,1309 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>老肥和大堂哥上山探寻_山村野趣探秘视频_乡野生活实录</title>
+<meta name="description" content="老肥和大堂哥上山探寻是一档山村野趣探秘视频，记录老肥和大堂哥上山探寻的过程，包含挖冬笋、寻野蜂蜜、溪流探源、山货辨识、路线难度与装备清单等条目，适合喜欢乡野生活与户外探秘的观众。">
+<meta name="keywords" content="山村探秘视频,挖冬笋实录,野蜂蜜采集,溪流探源路线,山货辨识">
+<style>
+:root{
+  --green-900:#1d3324;
+  --green-800:#2a4a32;
+  --green-700:#3a6342;
+  --green-600:#4d7d52;
+  --moss:#7d9b6a;
+  --clay:#b5643a;
+  --clay-light:#d98b5f;
+  --honey:#e0a33c;
+  --paper:#f7f5ee;
+  --paper-2:#efece0;
+  --panel:#ffffff;
+  --ink:#22271f;
+  --ink-2:#4a5346;
+  --ink-3:#75806d;
+  --line:#dcd8c8;
+  --line-soft:#e8e4d6;
+  --shadow:0 2px 10px rgba(29,51,36,.08);
+  --shadow-lg:0 8px 28px rgba(29,51,36,.13);
+  --r-s:6px;
+  --r-m:10px;
+  --r-l:16px;
+  --sans:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  --serif:"Songti SC","Noto Serif SC",Georgia,serif;
+  --announce-h:38px;
+  --head-h:64px;
+  --sticky-offset:102px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:var(--sans);
+  background:var(--paper);
+  color:var(--ink);
+  line-height:1.7;
+  font-size:15px;
+  -webkit-font-smoothing:antialiased;
+}
+h1,h2,h3,h4{margin:0;line-height:1.35;font-weight:700}
+p{margin:0 0 12px}
+ul,ol{margin:0 0 12px;padding-left:20px}
+li{margin-bottom:6px}
+a{color:var(--green-700);text-decoration:none}
+a:hover{text-decoration:underline}
+img{display:block;max-width:100%}
+[id]{scroll-margin-top:var(--sticky-offset)}
+::selection{background:rgba(224,163,60,.32)}
+
+/* ---------- 公告条 ---------- */
+.announce{
+  position:sticky;top:0;z-index:60;
+  height:var(--announce-h);
+  background:var(--green-900);
+  color:#e8e4d3;
+  display:flex;align-items:center;
+  font-size:13px;
+  overflow:hidden;
+}
+.announce .wrap{
+  max-width:1320px;margin:0 auto;width:100%;padding:0 20px;
+  display:flex;align-items:center;gap:14px;
+}
+.announce .dot{
+  width:7px;height:7px;border-radius:50%;background:var(--honey);
+  flex:none;box-shadow:0 0 0 3px rgba(224,163,60,.22);
+}
+.announce .txt{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.announce .txt b{color:#fff;font-weight:600}
+.announce .live{
+  flex:none;border:1px solid rgba(232,228,211,.35);border-radius:20px;
+  padding:1px 10px;font-size:12px;color:#f0ecd8;
+}
+.announce a{color:var(--honey);font-size:12.5px;flex:none}
+
+/* ---------- 页头 ---------- */
+.head{
+  position:sticky;top:var(--announce-h);z-index:55;
+  height:var(--head-h);
+  background:rgba(247,245,238,.96);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.head .wrap{
+  max-width:1320px;margin:0 auto;height:100%;padding:0 20px;
+  display:flex;align-items:center;gap:22px;
+}
+.brand{display:flex;align-items:center;gap:10px;flex:none;color:var(--green-900)}
+.brand:hover{text-decoration:none}
+.brand-mark{width:38px;height:38px;flex:none}
+.brand-text{display:flex;flex-direction:column;line-height:1.15}
+.brand-name{font-size:17.5px;font-weight:800;letter-spacing:.5px;font-family:var(--serif)}
+.brand-sub{font-size:10.5px;color:var(--ink-3);letter-spacing:1.6px}
+.nav{display:flex;gap:4px;flex:1;min-width:0;overflow-x:auto;scrollbar-width:none}
+.nav::-webkit-scrollbar{display:none}
+.nav a{
+  flex:none;padding:6px 11px;border-radius:var(--r-s);
+  font-size:14px;color:var(--ink-2);white-space:nowrap;
+}
+.nav a:hover{background:var(--paper-2);color:var(--green-900);text-decoration:none}
+.nav a.active{color:var(--green-800);font-weight:700;background:var(--paper-2)}
+.head-tools{display:flex;align-items:center;gap:10px;flex:none}
+.search{
+  display:flex;align-items:center;gap:6px;
+  background:var(--panel);border:1px solid var(--line);
+  border-radius:20px;padding:4px 6px 4px 12px;
+}
+.search input{
+  border:0;outline:0;background:transparent;font:inherit;font-size:13.5px;
+  width:132px;color:var(--ink);
+}
+.search input::placeholder{color:var(--ink-3)}
+.search button{
+  border:0;background:var(--green-700);color:#fff;border-radius:16px;
+  font:inherit;font-size:12.5px;padding:4px 12px;cursor:pointer;
+}
+.search button:hover{background:var(--green-800)}
+.search button:focus-visible,.nav a:focus-visible,.btn:focus-visible,.chip:focus-visible{
+  outline:2px solid var(--clay);outline-offset:2px;
+}
+
+/* ---------- 首屏 ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 420px at 82% -12%, rgba(125,155,106,.34), transparent 70%),
+    linear-gradient(170deg,#1d3324 0%,#2a4a32 55%,#33543a 100%);
+  color:#f2efe0;
+}
+.hero .wrap{
+  max-width:1320px;margin:0 auto;padding:52px 20px 56px;
+  display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);
+  gap:48px;align-items:center;
+}
+.hero-kicker{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:12.5px;letter-spacing:2px;color:#c8d8b8;
+  border:1px solid rgba(200,216,184,.3);border-radius:20px;
+  padding:3px 12px;margin-bottom:18px;
+}
+.hero-kicker i{width:5px;height:5px;border-radius:50%;background:var(--honey);display:block}
+.hero h1{
+  font-family:var(--serif);
+  font-size:clamp(30px,4.1vw,48px);
+  letter-spacing:1px;color:#fff;margin-bottom:16px;
+  text-shadow:0 2px 20px rgba(0,0,0,.22);
+}
+.hero-desc{
+  font-size:15.5px;line-height:1.85;color:#dbe4cf;max-width:560px;margin-bottom:22px;
+}
+.hero-desc b{color:#fff;font-weight:600}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:26px}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;
+  border-radius:24px;padding:10px 22px;font-size:14.5px;font-weight:600;
+  border:1px solid transparent;cursor:pointer;font-family:inherit;
+}
+.btn-primary{background:var(--honey);color:#2b2410}
+.btn-primary:hover{background:#eeb44f;text-decoration:none}
+.btn-ghost{background:transparent;color:#e6ecd9;border-color:rgba(230,236,217,.42)}
+.btn-ghost:hover{background:rgba(255,255,255,.1);text-decoration:none}
+.hero-stats{display:flex;flex-wrap:wrap;gap:26px}
+.hero-stats div{line-height:1.3}
+.hero-stats b{display:block;font-family:var(--serif);font-size:22px;color:var(--honey)}
+.hero-stats span{font-size:12.5px;color:#b9c8a8;letter-spacing:.5px}
+.hero-art{position:relative}
+.hero-art svg{width:100%;height:auto;display:block;filter:drop-shadow(0 14px 32px rgba(0,0,0,.3))}
+
+/* ---------- 布局 ---------- */
+.layout{
+  max-width:1320px;margin:0 auto;padding:34px 20px 10px;
+  display:grid;
+  grid-template-columns:186px minmax(0,1fr) 268px;
+  gap:30px;
+  align-items:start;
+}
+.side-left,.side-right{position:sticky;top:var(--sticky-offset);}
+.side-block{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--r-m);
+  padding:14px 14px 16px;margin-bottom:18px;box-shadow:var(--shadow);
+}
+.side-title{
+  font-size:12.5px;letter-spacing:1.6px;color:var(--ink-3);
+  font-weight:700;margin-bottom:10px;text-transform:uppercase;
+}
+.chan-list{list-style:none;padding:0;margin:0}
+.chan-list li{margin:0}
+.chan-list a{
+  display:flex;justify-content:space-between;align-items:center;gap:6px;
+  padding:7px 8px;border-radius:var(--r-s);font-size:13.8px;color:var(--ink-2);
+}
+.chan-list a:hover{background:var(--paper-2);color:var(--green-800);text-decoration:none}
+.chan-list .n{font-size:11.5px;color:var(--ink-3);font-variant-numeric:tabular-nums}
+.chan-list a.hot{color:var(--clay);font-weight:700}
+.chan-list a.hot .n{color:var(--clay-light)}
+
+.rank-list{list-style:none;padding:0;margin:0;counter-reset:rk}
+.rank-list li{
+  counter-increment:rk;display:flex;gap:9px;align-items:flex-start;
+  padding:8px 0;border-bottom:1px dashed var(--line-soft);margin:0;
+}
+.rank-list li:last-child{border-bottom:0;padding-bottom:0}
+.rank-list li::before{
+  content:counter(rk);flex:none;width:19px;height:19px;border-radius:4px;
+  background:var(--paper-2);color:var(--ink-3);font-size:11.5px;font-weight:700;
+  display:flex;align-items:center;justify-content:center;margin-top:3px;
+  font-variant-numeric:tabular-nums;
+}
+.rank-list li:nth-child(-n+3)::before{background:var(--clay);color:#fff}
+.rank-list a{font-size:13.5px;color:var(--ink);line-height:1.5}
+.rank-list a:hover{color:var(--clay);text-decoration:none}
+.rank-list .meta{display:block;font-size:11.5px;color:var(--ink-3);margin-top:1px}
+
+.update-stream{list-style:none;padding:0;margin:0}
+.update-stream li{
+  padding:9px 0 9px 14px;border-left:2px solid var(--line-soft);margin:0;position:relative;
+  font-size:13px;color:var(--ink-2);line-height:1.6;
+}
+.update-stream li::before{
+  content:"";position:absolute;left:-4px;top:15px;width:6px;height:6px;
+  border-radius:50%;background:var(--moss);
+}
+.update-stream li:first-child::before{background:var(--clay)}
+.update-stream b{color:var(--ink);font-weight:600;display:block;font-size:13.2px}
+.update-stream time{font-size:11.5px;color:var(--ink-3)}
+
+/* ---------- 主内容通用 ---------- */
+.main{min-width:0}
+.section{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--r-l);
+  padding:26px 28px 28px;margin-bottom:24px;box-shadow:var(--shadow);
+}
+.sec-head{
+  display:flex;align-items:flex-end;justify-content:space-between;
+  gap:16px;flex-wrap:wrap;margin-bottom:8px;
+}
+.sec-head h2{
+  font-family:var(--serif);font-size:21.5px;color:var(--green-900);letter-spacing:.5px;
+  display:flex;align-items:center;gap:10px;
+}
+.sec-head h2::before{
+  content:"";width:4px;height:19px;border-radius:2px;background:var(--clay);flex:none;
+}
+.sec-sub{font-size:13.5px;color:var(--ink-3);margin:0 0 18px;line-height:1.7}
+.sec-more{font-size:13px;color:var(--ink-3);white-space:nowrap}
+.sec-more:hover{color:var(--clay);text-decoration:none}
+
+/* 概览 */
+.overview p{font-size:14.8px;color:#333b30;line-height:1.92;margin-bottom:14px}
+.overview p:last-child{margin-bottom:0}
+.overview .lead{
+  font-size:15.2px;color:var(--ink);border-left:3px solid var(--moss);
+  padding-left:14px;margin-bottom:16px;
+}
+
+/* 卡片网格 */
+.card-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{
+  border:1px solid var(--line);border-radius:var(--r-m);overflow:hidden;
+  background:#fff;display:flex;flex-direction:column;
+  transition:box-shadow .18s,transform .18s;
+}
+.card:hover{box-shadow:var(--shadow-lg);transform:translateY(-2px)}
+.card-thumb{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--paper-2)}
+.card-thumb img{width:100%;height:100%;object-fit:cover}
+.card-thumb .tag-type{
+  position:absolute;left:8px;top:8px;
+  background:rgba(29,51,36,.86);color:#f3efe0;
+  font-size:11.5px;padding:2px 8px;border-radius:4px;letter-spacing:.5px;
+}
+.card-thumb .score{
+  position:absolute;right:8px;bottom:8px;
+  background:var(--honey);color:#2b2410;font-weight:700;
+  font-size:12px;padding:1px 7px;border-radius:4px;
+  font-variant-numeric:tabular-nums;
+}
+.card-body{padding:12px 13px 14px;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:15px;color:var(--green-900);margin-bottom:6px}
+.card-body h3 a{color:inherit}
+.card-body h3 a:hover{color:var(--clay);text-decoration:none}
+.card-body p{font-size:12.8px;color:var(--ink-2);line-height:1.68;margin-bottom:10px;flex:1}
+.tags{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:9px}
+.tag{
+  font-size:11.5px;color:var(--green-700);background:#eef2e7;
+  border-radius:4px;padding:1px 7px;white-space:nowrap;
+}
+.card-meta{
+  display:flex;justify-content:space-between;align-items:center;
+  font-size:11.5px;color:var(--ink-3);border-top:1px dashed var(--line-soft);
+  padding-top:8px;font-variant-numeric:tabular-nums;
+}
+.card-meta .heat{color:var(--clay);font-weight:600}
+
+/* 动态列表 */
+.dyn-list{list-style:none;padding:0;margin:0;border-top:1px solid var(--line-soft)}
+.dyn-list li{
+  display:grid;grid-template-columns:78px minmax(0,1fr) auto;gap:14px;align-items:baseline;
+  padding:11px 2px;border-bottom:1px dashed var(--line-soft);margin:0;
+}
+.dyn-list .kind{
+  font-size:11.5px;color:var(--clay);background:#fbeee4;
+  border-radius:4px;padding:1px 7px;text-align:center;font-weight:600;
+}
+.dyn-list .t{font-size:14px;color:var(--ink)}
+.dyn-list .t a{color:var(--green-800);font-weight:600}
+.dyn-list .t a:hover{color:var(--clay);text-decoration:none}
+.dyn-list .t span{color:var(--ink-2);font-size:13px;display:block;line-height:1.6}
+.dyn-list time{font-size:12px;color:var(--ink-3);white-space:nowrap;font-variant-numeric:tabular-nums}
+
+/* 分类入口 */
+.cat-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.cat{
+  display:block;border:1px solid var(--line);border-radius:var(--r-m);
+  padding:13px 14px;background:linear-gradient(160deg,#fff, #f8f6ec);
+  transition:border-color .16s,box-shadow .16s;
+}
+.cat:hover{border-color:var(--moss);box-shadow:var(--shadow);text-decoration:none}
+.cat b{display:block;font-size:14.5px;color:var(--green-800);margin-bottom:3px}
+.cat span{font-size:12px;color:var(--ink-3);line-height:1.55;display:block}
+.cat em{font-style:normal;font-size:11.5px;color:var(--clay);font-variant-numeric:tabular-nums}
+
+/* 深度解析 */
+.deep h3{
+  font-size:16.5px;color:var(--green-800);margin:22px 0 9px;
+  padding-left:11px;border-left:3px solid var(--honey);line-height:1.4;
+}
+.deep h3:first-of-type{margin-top:6px}
+.deep p{font-size:14.6px;color:#333b30;line-height:1.92;margin-bottom:12px}
+.deep ul{font-size:14.4px;color:#333b30;line-height:1.9;padding-left:20px}
+.deep ul li::marker{color:var(--moss)}
+.deep strong{color:var(--green-800)}
+
+/* 指南步骤 */
+.steps{list-style:none;padding:0;margin:0;counter-reset:st}
+.steps li{
+  counter-increment:st;position:relative;padding:0 0 18px 46px;margin:0;
+  border-left:1px dashed var(--line);margin-left:14px;
+}
+.steps li:last-child{border-left:1px dashed transparent;padding-bottom:0}
+.steps li::before{
+  content:counter(st);position:absolute;left:-15px;top:-2px;
+  width:29px;height:29px;border-radius:50%;
+  background:var(--green-700);color:#fff;font-size:13px;font-weight:700;
+  display:flex;align-items:center;justify-content:center;
+  font-variant-numeric:tabular-nums;
+}
+.steps h4{font-size:14.8px;color:var(--green-800);margin-bottom:4px}
+.steps p{font-size:13.8px;color:var(--ink-2);line-height:1.78;margin:0}
+
+/* FAQ */
+.faq details{
+  border:1px solid var(--line);border-radius:var(--r-m);
+  margin-bottom:10px;background:#fcfbf5;overflow:hidden;
+}
+.faq details[open]{border-color:var(--moss);background:#fff}
+.faq summary{
+  cursor:pointer;padding:13px 16px;font-size:14.6px;font-weight:600;
+  color:var(--green-800);list-style:none;position:relative;padding-right:42px;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"+";position:absolute;right:16px;top:50%;transform:translateY(-50%);
+  font-size:19px;color:var(--moss);font-weight:400;line-height:1;
+}
+.faq details[open] summary::after{content:"−";color:var(--clay)}
+.faq summary:focus-visible{outline:2px solid var(--clay);outline-offset:-2px}
+.faq .ans{padding:0 16px 15px;font-size:13.9px;color:var(--ink-2);line-height:1.82}
+.faq .ans p:last-child{margin-bottom:0}
+
+/* 评论 */
+.cmt-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.cmt{
+  border:1px solid var(--line-soft);border-radius:var(--r-m);
+  padding:12px 14px;background:#fcfbf5;
+}
+.cmt-top{display:flex;align-items:center;gap:8px;margin-bottom:6px}
+.ava{
+  width:26px;height:26px;border-radius:50%;flex:none;
+  display:flex;align-items:center;justify-content:center;
+  font-size:12px;font-weight:700;color:#fff;background:var(--green-600);
+  letter-spacing:0;
+}
+.cmt:nth-child(3n) .ava{background:var(--clay)}
+.cmt:nth-child(4n) .ava{background:var(--moss)}
+.cmt:nth-child(5n) .ava{background:#8a7a4e}
+.cmt-name{font-size:13px;font-weight:600;color:var(--green-800)}
+.cmt-tag{font-size:11px;color:var(--ink-3);margin-left:auto}
+.cmt p{font-size:13.2px;color:var(--ink-2);line-height:1.72;margin:0}
+.cmt p b{color:var(--clay);font-weight:600}
+
+/* 资讯 */
+.news-list{list-style:none;padding:0;margin:0}
+.news-list li{
+  display:flex;gap:14px;padding:13px 0;border-bottom:1px dashed var(--line-soft);margin:0;
+}
+.news-list li:last-child{border-bottom:0;padding-bottom:0}
+.news-list img{
+  width:108px;height:72px;flex:none;border-radius:var(--r-s);object-fit:cover;
+  background:var(--paper-2);
+}
+.news-list .n-body{min-width:0}
+.news-list h4{font-size:14.4px;color:var(--green-800);margin-bottom:3px}
+.news-list h4 a{color:inherit}
+.news-list h4 a:hover{color:var(--clay);text-decoration:none}
+.news-list p{font-size:12.8px;color:var(--ink-2);line-height:1.68;margin:0 0 3px}
+.news-list time{font-size:11.5px;color:var(--ink-3);font-variant-numeric:tabular-nums}
+
+/* 相关推荐标签 */
+.rel-tags{display:flex;flex-wrap:wrap;gap:9px}
+.rel-tags a{
+  border:1px solid var(--line);border-radius:20px;padding:5px 14px;
+  font-size:13.2px;color:var(--ink-2);background:#fcfbf5;
+}
+.rel-tags a:hover{border-color:var(--clay);color:var(--clay);background:#fbeee4;text-decoration:none}
+.rel-tags a span{color:var(--ink-3);font-size:11.5px;margin-left:4px}
+
+/* 榜单/时间线补充 */
+.board{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.bar-item{margin-bottom:11px}
+.bar-item:last-child{margin-bottom:0}
+.bar-top{display:flex;justify-content:space-between;font-size:13.2px;margin-bottom:4px;gap:10px}
+.bar-top b{color:var(--ink);font-weight:600}
+.bar-top span{color:var(--ink-3);font-size:12px;font-variant-numeric:tabular-nums;flex:none}
+.bar-track{height:7px;border-radius:4px;background:var(--paper-2);overflow:hidden}
+.bar-fill{height:100%;border-radius:4px;background:linear-gradient(90deg,var(--moss),var(--green-700))}
+.bar-item:nth-child(2) .bar-fill{background:linear-gradient(90deg,var(--clay-light),var(--clay))}
+.bar-item:nth-child(3) .bar-fill{background:linear-gradient(90deg,#e7c477,var(--honey))}
+
+.tl{list-style:none;padding:0;margin:0;position:relative}
+.tl::before{
+  content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:var(--line);
+}
+.tl li{position:relative;padding:0 0 16px 28px;margin:0}
+.tl li:last-child{padding-bottom:0}
+.tl li::before{
+  content:"";position:absolute;left:2px;top:6px;width:10px;height:10px;border-radius:50%;
+  background:#fff;border:2px solid var(--moss);
+}
+.tl li:first-child::before{border-color:var(--clay);background:var(--clay)}
+.tl time{font-size:11.5px;color:var(--clay);font-weight:600;display:block;font-variant-numeric:tabular-nums}
+.tl b{font-size:13.8px;color:var(--green-800);display:block;margin:1px 0 2px}
+.tl span{font-size:12.8px;color:var(--ink-2);line-height:1.65}
+
+/* 搜索无结果 */
+.no-result{
+  display:none;padding:22px;text-align:center;color:var(--ink-3);
+  font-size:14px;border:1px dashed var(--line);border-radius:var(--r-m);
+  background:#fcfbf5;
+}
+.no-result.show{display:block}
+.hidden-by-search{display:none !important}
+
+/* 页尾 */
+.foot{
+  background:var(--green-900);color:#c9d3bd;margin-top:20px;
+  border-top:4px solid var(--honey);
+}
+.foot .wrap{max-width:1320px;margin:0 auto;padding:40px 20px 26px}
+.foot-top{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:32px;margin-bottom:30px}
+.foot-brand{display:flex;align-items:center;gap:10px;margin-bottom:10px;color:#fff}
+.foot-brand svg{width:34px;height:34px}
+.foot-brand b{font-family:var(--serif);font-size:17px;letter-spacing:.5px;color:#fff}
+.foot p{font-size:13px;line-height:1.8;color:#a9b79c;margin:0 0 8px}
+.foot-col h5{font-size:13px;color:#f0ecd8;margin:0 0 10px;letter-spacing:1px;font-weight:700}
+.foot-col a{display:block;font-size:13px;color:#a9b79c;padding:3px 0}
+.foot-col a:hover{color:var(--honey);text-decoration:none}
+.foot-bottom{
+  border-top:1px solid rgba(201,211,189,.16);padding-top:16px;
+  display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
+  font-size:12px;color:#8b9a7e;line-height:1.7;
+}
+.foot-bottom span{max-width:760px}
+
+/* 响应式 */
+@media (max-width:1180px){
+  .layout{grid-template-columns:172px minmax(0,1fr);gap:24px}
+  .side-right{
+    position:static;grid-column:1 / -1;
+    display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;
+  }
+  .side-right .side-block{margin-bottom:0}
+  .card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cat-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media (max-width:1024px){
+  .hero .wrap{grid-template-columns:minmax(0,1fr);gap:34px;padding:40px 20px 44px}
+  .hero-art{max-width:460px}
+  .foot-top{grid-template-columns:1fr 1fr;gap:26px}
+  .search input{width:104px}
+}
+@media (max-width:880px){
+  .layout{grid-template-columns:minmax(0,1fr);padding-top:24px}
+  .side-left{position:static;order:2}
+  .main{order:1}
+  .side-right{order:3;grid-template-columns:repeat(2,minmax(0,1fr))}
+  .chan-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px}
+  .board{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:740px){
+  :root{--sticky-offset:100px}
+  .announce .wrap{gap:9px;padding:0 14px}
+  .announce .live{display:none}
+  .announce a{font-size:12px}
+  .head .wrap{padding:0 14px;gap:12px}
+  .brand-sub{display:none}
+  .nav{display:none}
+  .head-tools{margin-left:auto}
+  .search input{width:88px}
+  .layout{padding:18px 14px 8px}
+  .section{padding:20px 16px 22px;border-radius:var(--r-m)}
+  .sec-head h2{font-size:19px}
+  .card-grid{grid-template-columns:minmax(0,1fr)}
+  .cat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cmt-grid{grid-template-columns:minmax(0,1fr)}
+  .side-right{grid-template-columns:minmax(0,1fr)}
+  .dyn-list li{grid-template-columns:minmax(0,1fr);gap:4px}
+  .dyn-list .kind{justify-self:start}
+  .dyn-list time{justify-self:start}
+  .news-list img{width:86px;height:60px}
+  .hero-stats{gap:18px}
+  .hero-stats b{font-size:19px}
+  .foot .wrap{padding:30px 14px 20px}
+  .foot-top{grid-template-columns:minmax(0,1fr);gap:22px}
+  .faq summary{font-size:14px;padding:12px 38px 12px 13px}
+  .steps li{padding-left:40px}
+}
+@media (max-width:400px){
+  .cat-grid{grid-template-columns:minmax(0,1fr)}
+  .search input{width:64px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- 吸顶公告条 -->
+<div class="announce">
+  <div class="wrap">
+    <span class="dot" aria-hidden="true"></span>
+    <span class="txt"><b>本周新增 6 条探山实录</b>：冷竹坞冬笋、石门溪探源、断崖野蜂三处已上线，附路线与装备清单</span>
+    <span class="live">持续更新</span>
+    <a href="#updates">查看更新</a>
+  </div>
+</div>
+
+<!-- 吸顶页头 -->
+<header class="head">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="老肥和大堂哥上山探寻 首页">
+      <svg class="brand-mark" viewBox="0 0 40 40" role="img" aria-label="山峦与竹叶品牌标志">
+        <circle cx="20" cy="20" r="19" fill="#2a4a32"/>
+        <path d="M6 27 L15 14 L21 22 L26 16 L34 27 Z" fill="#7d9b6a"/>
+        <path d="M6 27 L34 27 L34 30 L6 30 Z" fill="#4d7d52"/>
+        <path d="M27 9 q6 3 6 9 -6 -1 -6 -9 z" fill="#e0a33c"/>
+        <path d="M28 11 q3 3 3 6" stroke="#2a4a32" stroke-width="1" fill="none"/>
+      </svg>
+      <span class="brand-text">
+        <span class="brand-name">老肥和大堂哥上山探寻</span>
+        <span class="brand-sub">SHAN YE TAN MI</span>
+      </span>
+    </a>
+    <nav class="nav" aria-label="主题导航">
+      <a href="#overview" class="active">领域概览</a>
+      <a href="#featured">精选实录</a>
+      <a href="#updates">最新动态</a>
+      <a href="#category">分类入口</a>
+      <a href="#deep">深度解析</a>
+      <a href="#guide">观看指南</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <div class="head-tools">
+      <form class="search" role="search" onsubmit="return false;">
+        <input id="siteSearch" type="search" placeholder="搜条目 / 路线 / 山货" aria-label="站内搜索条目、路线或山货">
+        <button type="button" id="searchBtn">搜索</button>
+      </form>
+    </div>
+  </div>
+</header>
+
+<!-- 首屏 -->
+<section class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <span class="hero-kicker"><i aria-hidden="true"></i>山村野趣 · 实景长记录</span>
+      <h1>老肥和大堂哥上山探寻</h1>
+      <p class="hero-desc">两个人、一条山路、一整个季节的山货。老肥和大堂哥上山探寻的实录里，有<b>冷竹坞的冬笋层</b>、<b>石门溪的源头水</b>，也有被野蜂追着跑的半里地。每一集都标出真实路线、耗时和当天收获，看之前先知道要爬多久、能挖到什么。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#featured">看本期精选实录</a>
+        <a class="btn btn-ghost" href="#guide">第一次看从哪集开始</a>
+      </div>
+      <div class="hero-stats">
+        <div><b>184</b><span>条探山实录</span></div>
+        <div><b>27</b><span>条完整路线</span></div>
+        <div><b>11月</b><span>冬笋季进行中</span></div>
+      </div>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <svg viewBox="0 0 460 330" role="img">
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#4a6a4e"/>
+            <stop offset="1" stop-color="#28402e"/>
+          </linearGradient>
+          <linearGradient id="m1" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#7d9b6a"/>
+            <stop offset="1" stop-color="#55764f"/>
+          </linearGradient>
+          <linearGradient id="m2" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#3a6342"/>
+            <stop offset="1" stop-color="#23412b"/>
+          </linearGradient>
+        </defs>
+        <rect x="0" y="0" width="460" height="330" rx="18" fill="url(#sky)"/>
+        <circle cx="356" cy="72" r="30" fill="#e0a33c" opacity=".9"/>
+        <circle cx="356" cy="72" r="44" fill="#e0a33c" opacity=".14"/>
+        <path d="M0 214 L74 128 L128 186 L188 106 L262 196 L330 138 L460 232 L460 330 L0 330 Z" fill="url(#m1)" opacity=".92"/>
+        <path d="M0 258 L86 190 L150 242 L226 172 L300 250 L372 206 L460 268 L460 330 L0 330 Z" fill="url(#m2)"/>
+        <path d="M196 330 q24 -62 68 -86 q-12 46 4 86 z" fill="#1b3021" opacity=".55"/>
+        <g stroke="#e8e4d3" stroke-width="2.4" stroke-linecap="round" fill="none" opacity=".85">
+          <path d="M150 300 q10 -26 30 -34"/>
+          <path d="M180 300 q-6 -22 -22 -32"/>
+          <path d="M152 300 l-8 -12"/>
+        </g>
+        <g fill="#e0a33c">
+          <circle cx="150" cy="300" r="4.5"/>
+          <circle cx="180" cy="300" r="4.5"/>
+          <circle cx="144" cy="288" r="3.4"/>
+        </g>
+        <g stroke="#c8d8b8" stroke-width="1.6" fill="none" opacity=".45">
+          <path d="M320 300 q26 -18 54 -18"/>
+          <path d="M320 300 q26 -6 54 4"/>
+        </g>
+        <g transform="translate(58,236)">
+          <ellipse cx="0" cy="0" rx="9" ry="11" fill="#e8e4d3" opacity=".9"/>
+          <circle cx="0" cy="-11" r="6" fill="#e8e4d3" opacity=".9"/>
+        </g>
+        <g transform="translate(88,248)">
+          <ellipse cx="0" cy="0" rx="10" ry="12" fill="#d98b5f" opacity=".9"/>
+          <circle cx="0" cy="-12" r="6.5" fill="#d98b5f" opacity=".9"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- 主体三栏布局 -->
+<div class="layout">
+
+  <!-- 左：频道索引 -->
+  <aside class="side-left">
+    <div class="side-block">
+      <div class="side-title">频道索引</div>
+      <ul class="chan-list">
+        <li><a href="#category" class="hot">冬笋挖掘 <span class="n">42</span></a></li>
+        <li><a href="#category">野蜂蜜采集 <span class="n">28</span></a></li>
+        <li><a href="#category">溪流探源 <span class="n">23</span></a></li>
+        <li><a href="#category">山货辨识 <span class="n">31</span></a></li>
+        <li><a href="#category">菌菇采摘 <span class="n">19</span></a></li>
+        <li><a href="#category">野果与草药 <span class="n">16</span></a></li>
+        <li><a href="#category">路线与装备 <span class="n">14</span></a></li>
+        <li><a href="#category">山中食宿 <span class="n">11</span></a></li>
+      </ul>
+    </div>
+    <div class="side-block">
+      <div class="side-title">本周关键词</div>
+      <div class="rel-tags">
+        <a href="#updates">冷竹坞</a>
+        <a href="#updates">冬笋层</a>
+        <a href="#updates">石门溪</a>
+        <a href="#updates">断崖蜂巢</a>
+        <a href="#updates">石灰菌</a>
+        <a href="#updates">金樱子</a>
+      </div>
+    </div>
+  </aside>
+
+  <!-- 中：主内容 -->
+  <main class="main">
+
+    <!-- 1 领域概览 -->
+    <section class="section overview" id="overview">
+      <div class="sec-head">
+        <h2>山村野趣探秘的领域概览</h2>
+        <span class="sec-more">约 460 字</span>
+      </div>
+      <p class="lead">老肥和大堂哥上山探寻属于实景长记录型的山村探秘内容：两个人背着竹篓进山，把挖、采、走、吃的过程原样拍下来，不剪掉空手而归的那半天。</p>
+      <p>这一类内容的核心不是风景航拍，而是“具体能拿到什么”。目前比较集中的方向有四块：<strong>冬笋与竹笋采挖</strong>（季节性最强，11 月到次年 2 月是主档期）、<strong>野蜂蜜与蜂蛹采集</strong>（夏秋为主，风险最高）、<strong>溪流探源与山涧生物观察</strong>（四季可拍，门槛最低）、<strong>野生菌菇与山货辨识</strong>（雨后两三天是窗口期）。老肥和大堂哥上山探寻的片单基本按这四条线铺开，每集只做一件事，尽量把判断过程讲清楚。</p>
+      <p>当前值得关注的具体内容，一是<strong>冷竹坞冬笋层</strong>——那是一片坡度接近 35 度的老竹林，笋层深、个头匀，但下山路滑，是今年讨论度最高的一处；二是<strong>石门溪上游的探源段</strong>，从石门村祠堂后上山，走约 2 小时 40 分到第一处跌水；三是<strong>断崖野蜂巢</strong>，大堂哥今年换了加厚防蜂服，采集方式改成割一半留一半。此外，<strong>石灰菌与松乳菇的区分</strong>、<strong>金樱子泡酒的最佳采摘期</strong>这两条辨识向内容，也在社区里被反复提问。</p>
+      <p>观看顺序建议按季节走：先看冬笋和菌菇这类“有明确产出”的，再看溪流探源这类“以走为主”的，最后看野蜂采集这类高风险条目。老肥和大堂哥上山探寻的多数实录都标了海拔爬升和单程耗时，可以先按自己的体力筛一遍再点开。</p>
+    </section>
+
+    <!-- 2 精选内容推荐 -->
+    <section class="section" id="featured">
+      <div class="sec-head">
+        <h2>精选探山实录</h2>
+        <span class="sec-more">9 条 · 按季节与难度排列</span>
+      </div>
+      <p class="sec-sub">每条实录都标注了采集类型、单程耗时和当期收获量，先看标签再看正片。</p>
+      <div class="card-grid" id="featuredGrid">
+
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/lengzhuwu-sun47/400/300" width="400" height="300" loading="lazy" alt="冷竹坞老竹林冬笋层实景">
+            <span class="tag-type">冬笋挖掘</span>
+            <span class="score">9.2</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#deep">冷竹坞冬笋层：35 度斜坡上的三小时</a></h3>
+            <div class="tags">
+              <span class="tag">老竹林</span><span class="tag">11月档</span><span class="tag">爬升 420 米</span>
+            </div>
+            <p>从冷竹坞口进山，走 50 分钟到笋层。老肥教的是看竹鞭走向和地面细裂纹，大堂哥负责下锄。这一集挖到 11 斤，也挖坏了两个笋。</p>
+            <div class="card-meta"><span>时长 26:14</span><span class="heat">1.8 万在看</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/shimenxi-tanyuan22/400/300" width="400" height="300" loading="lazy" alt="石门溪上游跌水与乱石河床">
+            <span class="tag-type">溪流探源</span>
+            <span class="score">8.7</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#deep">石门溪探源：走到第一处跌水要多久</a></h3>
+            <div class="tags">
+              <span class="tag">石门村</span><span class="tag">乱石河床</span><span class="tag">溯溪</span>
+            </div>
+            <p>两人从祠堂后上山，全程沿溪走。前半段好走，后半段要踩着石头过三处浅滩，大堂哥在第二处滑了一跤，鞋全湿。</p>
+            <div class="card-meta"><span>时长 31:40</span><span class="heat">1.2 万在看</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/duanya-yefeng09/400/300" width="400" height="300" loading="lazy" alt="断崖岩壁上的野生蜂巢">
+            <span class="tag-type">野蜂蜜采集</span>
+            <span class="score">9.5</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#deep">断崖蜂巢：割一半留一半的采法</a></h3>
+            <div class="tags">
+              <span class="tag">岩壁蜂巢</span><span class="tag">防蜂服</span><span class="tag">高风险</span>
+            </div>
+            <p>这集是全片单里风险最高的一条。大堂哥系绳下到岩壁，只割下半边巢脾，剩下的留给蜂群过冬。取蜜 4 斤 2 两。</p>
+            <div class="card-meta"><span>时长 22:08</span><span class="heat">3.4 万在看</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/shihuijun-junsu18/400/300" width="400" height="300" loading="lazy" alt="松林下石灰菌与松乳菇对照">
+            <span class="tag-type">山货辨识</span>
+            <span class="score">8.9</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#deep">石灰菌和松乳菇怎么分：三处不同</a></h3>
+            <div class="tags">
+              <span class="tag">菌褶</span><span class="tag">伤变</span><span class="tag">松林</span>
+            </div>
+            <p>两人在同一片松林里各采了一篮，摆开对照。老肥讲的是菌褶密度和掰开后的变色速度，大堂哥负责翻石头找菌窝。</p>
+            <div class="card-meta"><span>时长 18:52</span><span class="heat">9600 在看</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/jinyingzi-paojiu33/400/300" width="400" height="300" loading="lazy" alt="金樱子果实挂在带刺枝条上">
+            <span class="tag-type">野果与草药</span>
+            <span class="score">8.3</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#deep">金樱子泡酒：霜降后采才够甜</a></h3>
+            <div class="tags">
+              <span class="tag">霜降</span><span class="tag">去刺</span><span class="tag">果酒</span>
+            </div>
+            <p>带刺的藤本，摘的时候必须戴厚手套。这集讲采摘时点、去刺手法和泡酒比例，大堂哥试了三种糖量。</p>
+            <div class="card-meta"><span>时长 15:26</span><span class="heat">7200 在看</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/zhusun-wadong41/400/300" width="400" height="300" loading="lazy" alt="挖笋用的窄口锄与竹篓">
+            <span class="tag-type">路线与装备</span>
+            <span class="score">8.6</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#deep">挖笋装备清单：锄口宽度很关键</a></h3>
+            <div class="tags">
+              <span class="tag">窄口锄</span><span class="tag">竹篓</span><span class="tag">护膝</span>
+            </div>
+            <p>老肥把自己用了六年的窄口锄拆开讲：口宽 8 厘米最合适，太宽容易切断竹鞭。附带一份 12 件套进山清单。</p>
+            <div class="card-meta"><span>时长 12:44</span><span class="heat">6800 在看</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/shanzhong-shisu12/400/300" width="400" height="300" loading="lazy" alt="山腰土灶与柴火饭">
+            <span class="tag-type">山中食宿</span>
+            <span class="score">8.1</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#deep">山腰土灶饭：笋干焖腊肉的做法</a></h3>
+            <div class="tags">
+              <span class="tag">土灶</span><span class="tag">笋干</span><span class="tag">腊肉</span>
+            </div>
+            <p>下山后在守林人老周家的土灶上做的一顿。笋干提前泡了三小时，腊肉切厚片先煸油，两人吃了两锅饭。</p>
+            <div class="card-meta"><span>时长 20:05</span><span class="heat">1.1 万在看</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/shanyao-baoguo27/400/300" width="400" height="300" loading="lazy" alt="野生山药藤蔓与叶形特征">
+            <span class="tag-type">山货辨识</span>
+            <span class="score">8.4</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#deep">野生山药怎么找：看藤不看叶</a></h3>
+            <div class="tags">
+              <span class="tag">藤蔓</span><span class="tag">块茎</span><span class="tag">深挖</span>
+            </div>
+            <p>野生山药的藤会缠上灌木，叶形容易和几种藤本混淆。老肥的方法是顺着藤找主根，再判断块茎埋深，挖一株要半小时。</p>
+            <div class="card-meta"><span>时长 17:33</span><span class="heat">8400 在看</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/yuhou-junwo55/400/300" width="400" height="300" loading="lazy" alt="雨后林下菌窝与落叶层">
+            <span class="tag-type">菌菇采摘</span>
+            <span class="score">8.8</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#deep">雨后第三天进山：菌窝为什么在这</a></h3>
+            <div class="tags">
+              <span class="tag">雨后窗口</span><span class="tag">菌窝</span><span class="tag">落叶层</span>
+            </div>
+            <p>同一片林子，雨后第一天几乎空手，第三天却连出四窝。这集讲的是湿度、坡向和落叶厚度三件事怎么叠在一起。</p>
+            <div class="card-meta"><span>时长 24:10</span><span class="heat">1.5 万在看</span></div>
+          </div>
+        </article>
+
+      </div>
+      <div class="no-result" id="noResult">没有找到匹配的实录，换个词试试：冬笋、蜂巢、石门溪、菌菇。</div>
+    </section>
+
+    <!-- 3 最新更新 -->
+    <section class="section" id="updates">
+      <div class="sec-head">
+        <h2>最新更新与探山动态</h2>
+        <span class="sec-more">近 10 天</span>
+      </div>
+      <ul class="dyn-list">
+        <li>
+          <span class="kind">新上线</span>
+          <span class="t"><a href="#featured">冷竹坞冬笋层（下）</a><span>第 8 段已上线：斜坡收笋与背篓下山，含防滑走法。</span></span>
+          <time>11-28</time>
+        </li>
+        <li>
+          <span class="kind">预告</span>
+          <span class="t"><a href="#featured">石门溪探源（第三段）</a><span>周末更新：从第二处跌水走到源头泉眼，全程 4 小时。</span></span>
+          <time>11-27</time>
+        </li>
+        <li>
+          <span class="kind">新增路线</span>
+          <span class="t"><a href="#category">冷竹坞—守林屋环线</a><span>已补全轨迹与海拔剖面，单程 3.2 公里，爬升 420 米。</span></span>
+          <time>11-26</time>
+        </li>
+        <li>
+          <span class="kind">装备</span>
+          <span class="t"><a href="#guide">防蜂服加厚版实测反馈</a><span>大堂哥换了新款，面罩透气性提升，但袖口仍需加固。</span></span>
+          <time>11-25</time>
+        </li>
+        <li>
+          <span class="kind">社区</span>
+          <span class="t"><a href="#comments">石灰菌辨识讨论帖</a><span>评论区补充了三条不同产区的区分经验，已整理成对照表。</span></span>
+          <time>11-24</time>
+        </li>
+        <li>
+          <span class="kind">新上线</span>
+          <span class="t"><a href="#featured">金樱子采摘与去刺</a><span>霜降后第一批，附三种糖量的泡酒对比。</span></span>
+          <time>11-23</time>
+        </li>
+        <li>
+          <span class="kind">提示</span>
+          <span class="t"><a href="#faq">冬笋季采摘提醒</a><span>冷竹坞部分林地为村集体封育区，进山前需在村委登记。</span></span>
+          <time>11-22</time>
+        </li>
+        <li>
+          <span class="kind">新上线</span>
+          <span class="t"><a href="#featured">雨后第三天进山找菌窝</a><span>湿度与坡向的判断过程完整保留。</span></span>
+          <time>11-21</time>
+        </li>
+        <li>
+          <span class="kind">直播</span>
+          <span class="t"><a href="#featured">山腰土灶饭直播回放</a><span>笋干焖腊肉全过程，共 1 小时 12 分。</span></span>
+          <time>11-20</time>
+        </li>
+        <li>
+          <span class="kind">新增路线</span>
+          <span class="t"><a href="#category">断崖蜂巢观察点</a><span>只标注观察位，不提供下绳路径，安全自负。</span></span>
+          <time>11-19</time>
+        </li>
+      </ul>
+    </section>
+
+    <!-- 4 分类入口 -->
+    <section class="section" id="category">
+      <div class="sec-head">
+        <h2>按采集类型进入</h2>
+        <span class="sec-more">8 个分类</span>
+      </div>
+      <p class="sec-sub">分类对应进山时真正要做的事，不是按拍摄时间分。</p>
+      <div class="cat-grid">
+        <a class="cat" href="#featured"><b>冬笋挖掘</b><span>竹鞭走向、笋层判断、窄口锄用法 <em>42 条</em></span></a>
+        <a class="cat" href="#featured"><b>野蜂蜜采集</b><span>岩壁蜂巢、防蜂服、割半留半 <em>28 条</em></span></a>
+        <a class="cat" href="#featured"><b>溪流探源</b><span>溯溪走法、跌水定位、浅滩过河 <em>23 条</em></span></a>
+        <a class="cat" href="#featured"><b>山货辨识</b><span>石灰菌、松乳菇、野生山药、金樱子 <em>31 条</em></span></a>
+        <a class="cat" href="#featured"><b>菌菇采摘</b><span>雨后窗口、菌窝位置、落叶层厚度 <em>19 条</em></span></a>
+        <a class="cat" href="#featured"><b>野果与草药</b><span>霜降后采摘时点、去刺处理、泡制比例 <em>16 条</em></span></a>
+        <a class="cat" href="#guide"><b>路线与装备</b><span>轨迹剖面、12 件套清单、体力评估 <em>14 条</em></span></a>
+        <a class="cat" href="#featured"><b>山中食宿</b><span>守林屋借宿、土灶做法、柴火灶火候 <em>11 条</em></span></a>
+      </div>
+    </section>
+
+    <!-- 5 深度解析 -->
+    <section class="section deep" id="deep">
+      <div class="sec-head">
+        <h2>深度解析：同一条山路，四种拿法</h2>
+        <span class="sec-more">约 520 字</span>
+      </div>
+      <p>老肥和大堂哥上山探寻的片单看起来都是“进山—找—拿—回”，但四类采集的判断逻辑差别很大，混着看容易把风险估低。</p>
+
+      <h3>冬笋：判断的是竹鞭，不是竹子</h3>
+      <p>冬笋不长在地面上，找的是地下竹鞭的走向。老肥在冷竹坞那集讲得最细：先看母竹的竹节方向和竹梢倾斜，再找地表细裂纹与微微隆起的土层，最后下锄时留 3 厘米余量，避免切断竹鞭。挖坏一个笋，往往连带影响来年这片竹鞭的出笋。判断标准很具体——<strong>笋壳紧、笋尖微黄、根部不带青色</strong>，三条都满足才算上品。斜坡作业时背篓要侧背，不要背在靠坡的一侧。</p>
+
+      <h3>野蜂蜜：判断的是蜂群状态，不是巢大小</h3>
+      <p>断崖蜂巢那集风险最高，判断点也最硬。大堂哥下绳前会先看三件事：<strong>巢脾颜色</strong>（新巢偏白、老巢发褐）、<strong>出巢蜂的密度</strong>（密度高说明群势强，不宜大割）、<strong>当天风向</strong>（侧风比顺风安全）。采法是割一半留一半，割口要平整，避免蜜汁外流招来盗蜂。这一条和菌菇、野果完全不同——前者是“取多少”，后者是“能不能取”。</p>
+
+      <h3>菌菇：判断的是时间窗，不是眼力</h3>
+      <p>同一片松林，雨后第一天和第三天结果完全相反。这集给出的经验是：<strong>连续降雨 2 天以上、雨后第 2 至第 4 天、坡向偏东、落叶层厚度 3 至 5 厘米</strong>，四个条件叠在一起，菌窝出现概率最高。石灰菌与松乳菇的区分靠三点：菌褶密度、掰开后的变色速度、以及菌柄基部是否有环状痕迹。任何一条对不上，就不采。</p>
+
+      <h3>溪流探源：判断的是退路，不是进度</h3>
+      <p>石门溪那条线，两人走到第二处跌水就折返，因为上游乱石段一旦下雨，回程会比去程难一倍。判断标准是：<strong>水面是否有明显上涨痕迹、河床石头是否湿滑发亮、上游天空是否有积雨云</strong>。三条里中一条就该回头。探源类内容看起来最轻松，实际最考验折返判断。</p>
+      <ul>
+        <li>有明确产出的：冬笋、菌菇、野果——看判断标准，可照做</li>
+        <li>高风险取蜜：野蜂巢——只看流程，不建议模仿</li>
+        <li>以走为主：溪流探源——重点看折返点与天气判断</li>
+      </ul>
+    </section>
+
+    <!-- 6 观看/消费指南 -->
+    <section class="section" id="guide">
+      <div class="sec-head">
+        <h2>第一次看，按这个顺序</h2>
+        <span class="sec-more">4 步</span>
+      </div>
+      <ol class="steps">
+        <li>
+          <h4>先确认自己想看“拿东西”还是“走路”</h4>
+          <p>想看具体收获，从冬笋、菌菇、金樱子这几条开始；想看路线和风景，从石门溪探源开始。两类片子的节奏完全不同，混着看容易觉得拖。</p>
+        </li>
+        <li>
+          <h4>再看单程耗时和爬升，判断体力能不能跟上</h4>
+          <p>冷竹坞单程 50 分钟、爬升 420 米，属于中等强度；石门溪全程 4 小时，但坡度缓。带老人小孩的，先看溪流线和山腰土灶这类低强度条目。</p>
+        </li>
+        <li>
+          <h4>看判断标准那一集，别看合集</h4>
+          <p>同一个采集类型里，挑一条把判断标准讲完整的（如“石灰菌和松乳菇怎么分”），比连看五条收获向的更省时间。收获向的重复度高，判断标准每集只讲一次。</p>
+        </li>
+        <li>
+          <h4>最后再看评论区补充</h4>
+          <p>不同产区的经验差异很大，评论区常补充本地版本。比如石灰菌的变色速度，在山地和丘陵就有差别，看完正片再翻评论更有效率。</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- 7 FAQ -->
+    <section class="section faq" id="faq">
+      <div class="sec-head">
+        <h2>常见问题</h2>
+        <span class="sec-more">6 问</span>
+      </div>
+
+      <details>
+        <summary>冬笋一般什么时候挖最好？</summary>
+        <div class="ans"><p>以冷竹坞这一带为例，11 月中旬到次年 1 月是主档期，其中 12 月笋体最饱满。11 月早期笋偏小，1 月后期部分开始抬头变青，品质下降。判断当天适不适合进山，看前几天有没有下过透雨——土太干时笋层裂纹不明显，很难找。</p></div>
+      </details>
+
+      <details>
+        <summary>石灰菌和松乳菇到底有什么区别？</summary>
+        <div class="ans"><p>三点最实用：一是菌褶密度，松乳菇的褶更密更薄；二是掰开后变色速度，石灰菌变色快且偏青灰；三是菌柄基部，松乳菇常有环状痕迹而石灰菌没有。三条里只要有一条拿不准，就不要下锅。这类辨识内容建议看完整版再进山。</p></div>
+      </details>
+
+      <details>
+        <summary>第一次看老肥和大堂哥上山探寻，从哪一集开始比较好？</summary>
+        <div class="ans"><p>建议从“石门溪探源”开始。这条线节奏平缓、风险低，能先熟悉两人的讲述方式；看完再进“雨后第三天进山找菌窝”，理解他们怎么讲判断标准；最后再看“断崖蜂巢”这类高风险条目，不容易被画面带偏。</p></div>
+      </details>
+
+      <details>
+        <summary>野蜂蜜采集普通人能模仿吗？</summary>
+        <div class="ans"><p>不建议。断崖蜂巢那集里大堂哥系绳下到岩壁，用的是加厚防蜂服和双绳保护，且提前观察了群势和风向。普通人既没有装备也没有下绳经验，被蜇后出现过敏反应在山里很难处理。这一集当流程看，不要当教程看。</p></div>
+      </details>
+
+      <details>
+        <summary>溪流探源走到哪一段就该回头？</summary>
+        <div class="ans"><p>石门溪的经验是第二处跌水。判断依据有三条：水面是否出现上涨痕迹、河床石头是否湿滑发亮、上游天空是否有积雨云。三条中任意一条成立就折返。上游乱石段下雨后回程难度会翻倍，早回头比硬走划算。</p></div>
+      </details>
+
+      <details>
+        <summary>金樱子为什么要霜降之后采？</summary>
+        <div class="ans"><p>霜降后昼夜温差大，果实糖分积累更充分，泡出来的酒甜度更自然，不需要额外加太多糖。采摘时戴厚手套，果面细刺扎手且难清理；去刺可以用粗布搓，再冲洗。泡制比例那集里试了三种糖量，1:1.5 那组反馈最好。</p></div>
+      </details>
+    </section>
+
+    <!-- 8 用户评论 -->
+    <section class="section" id="comments">
+      <div class="sec-head">
+        <h2>观众怎么说</h2>
+        <span class="sec-more">16 条</span>
+      </div>
+      <div class="cmt-grid">
+        <div class="cmt"><div class="cmt-top"><span class="ava">山</span><span class="cmt-name">山脚下的老陈</span><span class="cmt-tag">冬笋</span></div><p>冷竹坞那集的竹鞭判断讲得比我师父细，特别是留 3 厘米余量这点，我之前一直切太靠边。</p></div>
+        <div class="cmt"><div class="cmt-top"><span class="ava">竹</span><span class="cmt-name">竹篓不空</span><span class="cmt-tag">装备</span></div><p>窄口锄口宽 8 厘米这个数据很实用，我换了之后断鞭少了很多，就是下山背着沉。</p></div>
+        <div class="cmt"><div class="cmt-top"><span class="ava">石</span><span class="cmt-name">石门溪边住</span><span class="cmt-tag">探源</span></div><p>作为本地人补充一句，第二处跌水往上是封育区，进之前确实要去村委说一声，视频里提了但不够显眼。</p></div>
+        <div class="cmt"><div class="cmt-top"><span class="ava">蜂</span><span class="cmt-name">不碰蜂巢</span><span class="cmt-tag">取蜜</span></div><p>割一半留一半这个做法值得推广，但真的别学下绳，我们村去年有人摔过。</p></div>
+        <div class="cmt"><div class="cmt-top"><span class="ava">菌</span><span class="cmt-name">松林捡菌人</span><span class="cmt-tag">辨识</span></div><p>石灰菌变色速度这条我验证过，丘陵这边确实更快，可能跟土质有关，评论区讨论很有用。</p></div>
+        <div class="cmt"><div class="cmt-top"><span class="ava">雨</span><span class="cmt-name">等雨第三天</span><span class="cmt-tag">菌菇</span></div><p>按雨后第三天去试了一次，真出窝了，但没他们那么多。坡向确实关键，我那片偏西。</p></div>
+        <div class="cmt"><div class="cmt-top"><span class="ava">金</span><span class="cmt-name">金樱子泡酒</span><span class="cmt-tag">野果</span></div><p>去刺用粗布搓这招好用，之前用手套扎了一手。糖量 1:1.5 我也试了，偏甜，下次减一点。</p></div>
+        <div class="cmt"><div class="cmt-top"><span class="ava">灶</span><span class="cmt-name">土灶柴火饭</span><span class="cmt-tag">食宿</span></div><p>笋干焖腊肉那集看饿了。我按他说的泡三小时，口感确实比泡一小时好，不柴。</p></div>
+        <div class="cmt"><div class="cmt-top"><span class="ava">慢</span><span class="cmt-name">走慢一点</span><span class="cmt-tag">节奏</span></div><p>片子节奏偏慢，空手而归的部分也不剪，一开始不太习惯，看两集反而觉得真实。</p></div>
+        <div class="cmt"><div class="cmt-top"><span class="ava">路</span><span class="cmt-name">路痴上山</span><span class="cmt-tag">路线</span></div><p>轨迹剖面图很有用，我照着走了一遍冷竹坞环线，爬升数据挺准，就是下山那段比图上看着滑。</p></div>
+        <div class="cmt"><div class="cmt-top"><span class="ava">药</span><span class="cmt-name">山药挖断三根</span><span class="cmt-tag">山货</span></div><p>野生山药看藤不看叶这条我吃了亏才懂，之前挖断三根，块茎一断就废了。</p></div>
+        <div class="cmt"><div class="cmt-top"><span class="ava">老</span><span class="cmt-name">老周守林屋</span><span class="cmt-tag">食宿</span></div><p>守林屋能借宿这点拍得不够清楚，其实是需要提前打招呼的，别看了就直接上山。</p></div>
+        <div class="cmt"><div class="cmt-top"><span class="ava">风</span><span class="cmt-name">看风向的人</span><span class="cmt-tag">取蜜</span></div><p>侧风比顺风安全这个说法第一次听到，挺有道理，蜂群受惊时的移动方向确实跟风有关。</p></div>
+        <div class="cmt"><div class="cmt-top"><span class="ava">对</span><span class="cmt-name">对照着看</span><span class="cmt-tag">辨识</span></div><p>菌褶密度那段建议配静止图，视频里一晃就过去了，反复拖进度条才看清。</p></div>
+        <div class="cmt"><div class="cmt-top"><span class="ava">霜</span><span class="cmt-name">霜降以后</span><span class="cmt-tag">野果</span></div><p>金樱子确实霜降后更甜，我们这边老人也是这么说的，视频把这个时点讲明白了。</p></div>
+        <div class="cmt"><div class="cmt-top"><span class="ava">中</span><span class="cmt-name">中评一枚</span><span class="cmt-tag">综合</span></div><p>内容扎实，但同类收获向的集数有点多，判断标准那几集才是真正有价值的，希望多一些。</p></div>
+      </div>
+    </section>
+
+    <!-- 9 相关资讯 -->
+    <section class="section" id="news">
+      <div class="sec-head">
+        <h2>相关资讯</h2>
+        <span class="sec-more">6 条</span>
+      </div>
+      <ul class="news-list">
+        <li>
+          <img src="https://picsum.photos/seed/dongsun-jijie61/600/400" width="600" height="400" loading="lazy" alt="冷竹坞竹林冬笋季现场">
+          <div class="n-body">
+            <h4><a href="#updates">冷竹坞冬笋季开档，进山登记改为线上预约</a></h4>
+            <p>村委公告显示，封育区内的采摘需提前一天预约，每批限 20 人，老肥和大堂哥上山探寻的拍摄也按此执行。</p>
+            <time>2026-11-26</time>
+          </div>
+        </li>
+        <li>
+          <img src="https://picsum.photos/seed/shimenxi-luxian38/600/400" width="600" height="400" loading="lazy" alt="石门溪上游步道与指示牌">
+          <div class="n-body">
+            <h4><a href="#category">石门溪探源步道新增三处指示牌</a></h4>
+            <p>第二处跌水附近加装了折返提示牌，标注了上游天气预警方式，对初次溯溪的人更友好。</p>
+            <time>2026-11-23</time>
+          </div>
+        </li>
+        <li>
+          <img src="https://picsum.photos/seed/fengfu-anquan52/600/400" width="600" height="400" loading="lazy" alt="防蜂服与安全绳装备展示">
+          <div class="n-body">
+            <h4><a href="#guide">防蜂服新国标草案征求意见，透气性列入指标</a></h4>
+            <p>草案对防蜂服的面罩网孔与袖口密封提出量化要求，大堂哥在片中提到的新款正好对应这一方向。</p>
+            <time>2026-11-21</time>
+          </div>
+        </li>
+        <li>
+          <img src="https://picsum.photos/seed/shihuijun-bian64/600/400" width="600" height="400" loading="lazy" alt="松林下野生菌生长环境">
+          <div class="n-body">
+            <h4><a href="#faq">多地发布野生菌采食提示，强调三不采</a></h4>
+            <p>提示内容与老肥和大堂哥上山探寻片中的辨识标准基本一致：不确定不采、变色异常不采、菌柄环痕不清不采。</p>
+            <time>2026-11-19</time>
+          </div>
+        </li>
+        <li>
+          <img src="https://picsum.photos/seed/jinyingzi-shoutou71/600/400" width="600" height="400" loading="lazy" alt="金樱子果实与采摘手套">
+          <div class="n-body">
+            <h4><a href="#featured">金樱子收购价走高，霜降后采摘量明显增加</a></h4>
+            <p>本地收购点反馈，今年霜降后一周的收购量较去年同期增加约三成，采摘时点和去刺处理成为讨论焦点。</p>
+            <time>2026-11-17</time>
+          </div>
+        </li>
+        <li>
+          <img src="https://picsum.photos/seed/shanyao-wajue29/600/400" width="600" height="400" loading="lazy" alt="野生山药藤蔓攀附灌木">
+          <div class="n-body">
+            <h4><a href="#category">野生山药采挖引发资源讨论，多地试行轮采</a></h4>
+            <p>由于块茎一断即废、恢复周期长，部分产区开始试行分区轮采，与片中“挖一株要半小时”的观察相互印证。</p>
+            <time>2026-11-14</time>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <!-- 10 相关推荐 -->
+    <section class="section" id="related">
+      <div class="sec-head">
+        <h2>延伸方向</h2>
+        <span class="sec-more">8 个标签</span>
+      </div>
+      <p class="sec-sub">热门推荐讲当下能看的条目，这里给的是可以继续往下追的具体方向。</p>
+      <div class="rel-tags">
+        <a href="#deep">竹鞭走向判断 <span>冬笋</span></a>
+        <a href="#deep">岩壁蜂巢观察位 <span>取蜜</span></a>
+        <a href="#deep">跌水定位与折返点 <span>溯溪</span></a>
+        <a href="#deep">菌褶密度对照 <span>辨识</span></a>
+        <a href="#guide">12 件套进山清单 <span>装备</span></a>
+        <a href="#guide">海拔剖面读法 <span>路线</span></a>
+        <a href="#featured">土灶柴火火候 <span>食宿</span></a>
+        <a href="#faq">霜降采摘时点 <span>野果</span></a>
+      </div>
+    </section>
+
+    <!-- 11 补充：榜单 + 时间线 -->
+    <section class="section" id="board">
+      <div class="sec-head">
+        <h2>本月探山榜与条目时间线</h2>
+        <span class="sec-more">11 月</span>
+      </div>
+      <div class="board">
+        <div>
+          <div class="side-title" style="margin-bottom:12px">本月播放榜</div>
+          <div class="bar-item">
+            <div class="bar-top"><b>断崖蜂巢：割一半留一半</b><span>3.4 万</span></div>
+            <div class="bar-track"><div class="bar-fill" style="width:100%"></div></div>
+          </div>
+          <div class="bar-item">
+            <div class="bar-top"><b>冷竹坞冬笋层（上）</b><span>1.8 万</span></div>
+            <div class="bar-track"><div class="bar-fill" style="width:56%"></div></div>
+          </div>
+          <div class="bar-item">
+            <div class="bar-top"><b>雨后第三天进山找菌窝</b><span>1.5 万</span></div>
+            <div class="bar-track"><div class="bar-fill" style="width:46%"></div></div>
+          </div>
+          <div class="bar-item">
+            <div class="bar-top"><b>石门溪探源：第一处跌水</b><span>1.2 万</span></div>
+            <div class="bar-track"><div class="bar-fill" style="width:37%"></div></div>
+          </div>
+          <div class="bar-item">
+            <div class="bar-top"><b>山腰土灶饭：笋干焖腊肉</b><span>1.1 万</span></div>
+            <div class="bar-track"><div class="bar-fill" style="width:34%"></div></div>
+          </div>
+        </div>
+        <div>
+          <div class="side-title" style="margin-bottom:12px">11 月条目时间线</div>
+          <ul class="tl">
+            <li><time>11-28</time><b>冷竹坞冬笋层（下）</b><span>斜坡收笋与背篓下山</span></li>
+            <li><time>11-26</time><b>冷竹坞环线轨迹补全</b><span>单程 3.2 公里，爬升 420 米</span></li>
+            <li><time>11-23</time><b>金樱子采摘与去刺</b><span>霜降后第一批，三种糖量对比</span></li>
+            <li><time>11-21</time><b>雨后第三天进山找菌窝</b><span>湿度、坡向、落叶层三条件</span></li>
+            <li><time>11-19</time><b>断崖蜂巢观察点标注</b><span>仅标观察位，不提供下绳路径</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 右：辅助栏 -->
+  <aside class="side-right">
+    <div class="side-block">
+      <div class="side-title">本周热看</div>
+      <ol class="rank-list">
+        <li><a href="#featured">断崖蜂巢：割一半留一半的采法<span class="meta">野蜂蜜采集 · 3.4 万</span></a></li>
+        <li><a href="#featured">冷竹坞冬笋层：35 度斜坡上的三小时<span class="meta">冬笋挖掘 · 1.8 万</span></a></li>
+        <li><a href="#featured">雨后第三天进山：菌窝为什么在这<span class="meta">菌菇采摘 · 1.5 万</span></a></li>
+        <li><a href="#featured">石门溪探源：走到第一处跌水要多久<span class="meta">溪流探源 · 1.2 万</span></a></li>
+        <li><a href="#featured">山腰土灶饭：笋干焖腊肉的做法<span class="meta">山中食宿 · 1.1 万</span></a></li>
+        <li><a href="#featured">石灰菌和松乳菇怎么分：三处不同<span class="meta">山货辨识 · 9600</span></a></li>
+        <li><a href="#featured">野生山药怎么找：看藤不看叶<span class="meta">山货辨识 · 8400</span></a></li>
+        <li><a href="#featured">金樱子泡酒：霜降后采才够甜<span class="meta">野果与草药 · 7200</span></a></li>
+      </ol>
+    </div>
+    <div class="side-block">
+      <div class="side-title">更新流</div>
+      <ul class="update-stream">
+        <li><b>冬笋层（下）已上线</b><time>11-28</time></li>
+        <li><b>石门溪第三段预告</b><time>11-27</time></li>
+        <li><b>冷竹坞环线轨迹补全</b><time>11-26</time></li>
+        <li><b>防蜂服实测反馈</b><time>11-25</time></li>
+        <li><b>石灰菌辨识讨论整理</b><time>11-24</time></li>
+      </ul>
+    </div>
+    <div class="side-block">
+      <div class="side-title">进山提示</div>
+      <p style="font-size:12.8px;color:var(--ink-2);line-height:1.75;margin:0">冷竹坞部分林地为村集体封育区，进山前需在村委预约登记；断崖蜂巢仅标注观察位，不提供下绳路径，请勿模仿。</p>
+    </div>
+  </aside>
+
+</div>
+
+<!-- 页尾 -->
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-top">
+      <div>
+        <div class="foot-brand">
+          <svg viewBox="0 0 40 40" role="img" aria-label="山峦与竹叶品牌标志">
+            <circle cx="20" cy="20" r="19" fill="#3a6342"/>
+            <path d="M6 27 L15 14 L21 22 L26 16 L34 27 Z" fill="#7d9b6a"/>
+            <path d="M6 27 L34 27 L34 30 L6 30 Z" fill="#4d7d52"/>
+            <path d="M27 9 q6 3 6 9 -6 -1 -6 -9 z" fill="#e0a33c"/>
+          </svg>
+          <b>老肥和大堂哥上山探寻</b>
+        </div>
+        <p>两个人、一条山路、一整个季节的山货。记录冬笋、野蜂、菌菇与溪流源头的实景过程，标注真实路线与判断标准。</p>
+      </div>
+      <div class="foot-col">
+        <h5>采集类型</h5>
+        <a href="#category">冬笋挖掘</a>
+        <a href="#category">野蜂蜜采集</a>
+        <a href="#category">菌菇采摘</a>
+        <a href="#category">山货辨识</a>
+      </div>
+      <div class="foot-col">
+        <h5>路线与装备</h5>
+        <a href="#guide">进山装备清单</a>
+        <a href="#guide">海拔剖面读法</a>
+        <a href="#updates">冷竹坞环线</a>
+        <a href="#updates">石门溪探源</a>
+      </div>
+      <div class="foot-col">
+        <h5>社区</h5>
+        <a href="#comments">观众评论</a>
+        <a href="#faq">常见问题</a>
+        <a href="#news">相关资讯</a>
+        <a href="#board">本月榜单</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>内容为实景记录，采集数据与路线信息按当期拍摄整理；封育区与限采规定以当地村委公告为准。野外采集存在风险，请勿模仿高风险操作。</span>
+      <span>© 2026 老肥和大堂哥上山探寻 · 乡野实录</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var input = document.getElementById('siteSearch');
+  var btn = document.getElementById('searchBtn');
+  var grid = document.getElementById('featuredGrid');
+  var noResult = document.getElementById('noResult');
+  if(!input || !grid) return;
+
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+
+  function run(){
+    var q = (input.value || '').trim().toLowerCase();
+    if(!q){
+      cards.forEach(function(c){ c.classList.remove('hidden-by-search'); });
+      noResult.classList.remove('show');
+      return;
+    }
+    var hit = 0;
+    cards.forEach(function(c){
+      var text = c.textContent.toLowerCase();
+      var match = text.indexOf(q) !== -1;
+      c.classList.toggle('hidden-by-search', !match);
+      if(match) hit++;
+    });
+    noResult.classList.toggle('show', hit === 0);
+  }
+
+  btn.addEventListener('click', run);
+  input.addEventListener('input', run);
+  input.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); run(); }
+  });
+
+  // 导航高亮
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav a'));
+  var sections = navLinks.map(function(a){
+    var id = a.getAttribute('href').slice(1);
+    return document.getElementById(id);
+  });
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var idx = sections.indexOf(en.target);
+          if(idx > -1){
+            navLinks.forEach(function(l){ l.classList.remove('active'); });
+            navLinks[idx].classList.add('active');
+          }
+        }
+      });
+    }, {rootMargin:'-110px 0px -70% 0px', threshold:0});
+    sections.forEach(function(s){ if(s) io.observe(s); });
+  }
+})();
+</script>
+</body>
+  </html>
